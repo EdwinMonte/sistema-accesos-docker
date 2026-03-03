@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Bitácora</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light">
+
+    <nav class="navbar navbar-dark bg-dark mb-4 shadow-sm">
+        <div class="container-fluid">
+            <span class="navbar-brand mb-0 h1">Sistema de Accesos</span>
+            <a href="index.html" class="btn btn-outline-light btn-sm">Cerrar Sesión</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h2 class="mb-4">Bitácora de Accesos</h2>
+        
+        <div class="table-responsive bg-white p-3 rounded shadow-sm">
+            <table class="table table-hover align-middle">
+                <thead class="table-dark">
+                    <tr>
+                        <th>ID Registro</th>
+                        <th>Usuario</th>
+                        <th>Fecha y Hora</th>
+                        <th>Dirección IP</th>
+                        <th>Estado</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Carlos Mendoza</td>
+                        <td>2026-03-03 08:30:00</td>
+                        <td>192.168.1.10</td>
+                        <td><span class="badge bg-success">Correcto</span></td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Ana Torres</td>
+                        <td>2026-03-03 09:15:22</td>
+                        <td>192.168.1.15</td>
+                        <td><span class="badge bg-danger">Fallido</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+</body>
+</html>

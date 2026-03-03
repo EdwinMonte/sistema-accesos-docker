@@ -1,0 +1,23 @@
+services:
+  db:
+    image: mariadb:latest
+    container_name: mariadb_accesos
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpassword
+      MYSQL_DATABASE: gestion_accesos
+      MYSQL_USER: admin_accesos
+      MYSQL_PASSWORD: secretpassword
+    ports:
+      - "3307:3306"
+    volumes:
+      - ./init.sql:/docker-entrypoint-initdb.d/init.sql
+
+  web:
+    build: .
+    container_name: web_backend
+    ports:
+      - "8080:80"
+    volumes:
+      - ./public:/var/www/html
+    depends_on:
+      - db
